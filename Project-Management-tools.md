@@ -63,3 +63,13 @@
 
 
 ![](https://wac-cdn-2.atlassian.com/image/upload/f_auto,q_auto/dam/jcr:858144d1-e857-4ab8-8861-2a71112e7a37/JSW-tour-board.png?cdnVersion=154)
+
+## Compare
+
+#### Asana vs Trello vs JIRA
+| Compare | Asana | Trello | JIRA |
+|---------|--------|-----------|-----------|
+| ราคา | ปานกลาง  | ถูกที่สุด  | แพงที่สุด |
+| ความยากง่ายในการใช้งาน | ยาก |  ง่าย  | ยาก |
+| ขนาดทีมที่เหมาะกับการใช้งาน | ขนาดใหญ่  | ขนาดเล็กถึงกลาง  | เหมาะสมกับทุกขนาด  |
+| Feature | มากที่สุด | น้อยสุด | ปานกลาง |
