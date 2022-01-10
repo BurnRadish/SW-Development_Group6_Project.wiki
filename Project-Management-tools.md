@@ -47,3 +47,4 @@
 * มีฟีเจอร์ที่เหมาะกับการบริหารจัดการโปรเจคที่มีความซับซ้อน
 * ถูก optimized มาให้เหมาะกับโปรเจคที่มีเกี่ยวข้องกับซอฟต์แวร์
 
+![](https://wac-cdn-2.atlassian.com/image/upload/f_auto,q_auto/dam/jcr:858144d1-e857-4ab8-8861-2a71112e7a37/JSW-tour-board.png?cdnVersion=154)
