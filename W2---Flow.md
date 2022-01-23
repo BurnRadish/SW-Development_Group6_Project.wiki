@@ -11,8 +11,8 @@
 | 2 | ค้นหาสถานที่เที่ยว fail |  ใส่คำค้นหาสถานที่เที่ยวแต่ไม่พบในระบบหรือใส่ชื่อผิดทำให้หาไม่เจอ | คำค้นหา (String) | แสดงข้อความ “ไม่พบสถานที่เที่ยวที่กำลังคนหา กรุณาลองใหม่อีกครั้ง” |
 ## Technical :
 #### Frontend
-![](https://i.imgur.com/BOVVXrz.png)
-* ออกแบบ UI ด้วย vue.js
+![](https://i.imgur.com/jnhB1Od.png)
+* ออกแบบ UI
 * เขียนโค้ดด้วย Vue.js
 * Test API โดยการส่ง Request และตรวจสอบผลลัพธ์ 
      * Tour API -> API สำหรับดึงข้อมูลสถานที่
@@ -21,7 +21,7 @@
 * Deploy ระบบ
 #### Backend 
 ![](https://i.imgur.com/1coSZCZ.png) 
-* สร้าง vue router เพื่อทำการเชื่อมต่อ path ไปแต่ละหน้า
+* เรียกใช้ router เพื่อทำการกำหนดเส้นทางการเชื่อมต่อ
 * ทำการสร้าง CRUD
 * ทำการ Test API ด้วย POSTMAN
 * Deploy ระบบ
@@ -42,8 +42,8 @@
 | 2 | Search hotel fail | กรณีใส่คำค้นหาที่พัก แต่ไม่มีในระบบหรือใส่ชื่อผิด | คำค้นหา (String) | แสดง dialog message ว่า “ไม่พบโรงแรมที่ค้นหากรุณาค้นใหม่อีกครั้ง” |
 ## Technical :
 #### Frontend
-![](https://i.imgur.com/4JUnIiQ.png)
-* ออกแบบ UI ด้วย vue.js
+![](https://i.imgur.com/jnhB1Od.png)
+* ออกแบบ UI
 * เขียนโค้ดด้วย Vue.js
 * Test API โดยการส่ง Request และตรวจสอบผลลัพธ์ 
      * Tour API -> API สำหรับดึงข้อมูลสถานที่
@@ -52,7 +52,7 @@
 * Deploy ระบบ
 #### Backend
 ![](https://i.imgur.com/cjZx7b1.png)
-* สร้าง vue router เพื่อทำการเชื่อมต่อ path ไปแต่ละหน้า
+* เรียกใช้ router เพื่อทำการกำหนดเส้นทางการเชื่อมต่อ
 * ทำการสร้าง CRUD
 * ทำการ Test API ด้วย POSTMAN
 * Deploy ระบบ
@@ -84,22 +84,23 @@
 
 
 ##### Frontend
-+ การออกแบบ UI โดยใช้ Vue.js
+![](https://i.imgur.com/jnhB1Od.png)
++ ออกแบบ UI
 + Coding Vue
 + ออกแบบโครงสร้างและหน้าต่างๆ ประกอบไปด้วย Main.js, ResArea.js, Restaurant.js, ResDetail.js
 + Test API ทดสอบ API โดยการส่ง Request และตรวจสอบผลลัพธ์ ประกอบไปด้วย
   + Tour API -> API สำหรับดึงข้อมูลสถานที่
   + Map -> API สำหรับแสดงผลลัพธ์แผนที่
 
-![Imgur](https://i.imgur.com/zBiubnh.jpg)
 
 ##### Backend
-* สร้าง Vue Router เพื่อทำการสร้าง Path ไปแต่ละหน้า
-* สร้าง CRUD เพื่อใช้กับระบบ Review
+![Imgur](https://i.imgur.com/3x2Pbc3.jpg)
+
+* เรียกใช้ router เพื่อทำการกำหนดเส้นทางการเชื่อมต่อ
+* ทำการสร้าง CRUD
 * Test ระบบ API ด้วย postman
 * Deploy ระบบ
 
-![Imgur](https://i.imgur.com/3x2Pbc3.jpg)
 
 #### Database
 * ดึงข้อมูล Comment โดยส่งข้อมูล Comment ที่ ID ตรงกัน
@@ -122,16 +123,17 @@
 
 ### Technical 
 #### Frontend<br/>
-![](https://i.imgur.com/l0OV30z.png)
+![](https://i.imgur.com/jnhB1Od.png)
 
-* การออกแบบ UI ด้วย Vue.js<br/>
+* การออกแบบ UI <br/>
 * เขียนโค้ดด้วย Vue.js ซึ่งประกอบไปด้วย WriteReview.js, EditReview.js<br/>
 * Test ว่าสามารถเรียกข้อมูลผ่าน REST API มาแสดงได้อย่างถูกต้องหรือไม่<br/>
 * Deploy ระบบ<br/>
 
 #### Backend<br/>
-![](https://i.imgur.com/0sDqR0g.png)
-
+![](https://i.imgur.com/7Gjujsa.png)
+* ออกแบบ api
+* สร้าง router
 * เขียน REST api สำหรับดึงข้อมูลจาก Database<br/>
 * Test ระบบผ่าน Postman ว่าสามารถดึงข้อมูลมาได้อย่างถูกต้องหรือไม่<br/>
 * Deploy ระบบ<br/>
