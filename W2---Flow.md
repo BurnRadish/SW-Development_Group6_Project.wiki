@@ -1,31 +1,3 @@
-* ดึง Comment ของแต่ละสถานที่มาแสดง
-
-<br/>
-
-# Flow : หาสถานที่พัก
-#### User flow :
-![](https://i.imgur.com/A5b8mFa.png)
-#### UI flow :
-![](https://i.imgur.com/b9SmpE6.png)
-## Acceptance test :
-| Case No. | Case Name | Case Description | Input | Expected result |
-|--------------|------------------|------------------------|--------|-----------------------|
-| 1 | Search hotel success | ใส่คำค้นหาสถานที่พัก | คำค้นหา (String) | แสดงรายชื่อสถานที่พักที่ตรงกับ/หรือใกล้เคียงกับคำค้นหา |
-| 2 | Search hotel fail | กรณีใส่คำค้นหาที่พัก แต่ไม่มีในระบบหรือใส่ชื่อผิด | คำค้นหา (String) | แสดง dialog message ว่า “ไม่พบโรงแรมที่ค้นหากรุณาค้นใหม่อีกครั้ง” |
-## Technical :
-#### Frontend
-![](https://i.imgur.com/jnhB1Od.png)
-* ออกแบบ UI
-* เขียนโค้ดด้วย Vue.js
-* Test API โดยการส่ง Request และตรวจสอบผลลัพธ์ 
-     * Tour API -> API สำหรับดึงข้อมูลสถานที่
-     * Map -> API สำหรับแสดงผลลัพธ์แผนที่
-* ทดสอบการทำงาน
-* Deploy ระบบ
-#### Backend
-![](https://i.imgur.com/cjZx7b1.png)
-* เรียกใช้ router เพื่อทำการกำหนดเส้นทางการเชื่อมต่อ
-* ทำการสร้าง CRUD
 * ทำการ Test API ด้วย POSTMAN
 * Deploy ระบบ
 #### Database :
