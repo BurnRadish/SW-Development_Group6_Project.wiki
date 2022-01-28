@@ -45,6 +45,24 @@ Router ของหน้านั้นๆ
 * Test API โดยการส่ง Request และตรวจสอบผลลัพธ์
 * ทดสอบการทำงาน
 * Deploy ระบบ
+#### รายละเอียด API
+**1.TAT Web Service APIs** <br/>
+รายละเอียด : เป็น public api ของการท่องเที่ยงแห่งประเทศไทย ไว้สำหรับค้นหาสถานที่ท่องเที่ยวในประเทศไทย 
+
+วิธีการใช้งาน (api document)
+https://developers.tourismthailand.org/console/document/apiref/webapi/placesearch
+
+1.1  ทำการส่ง HTTP Request โดยใส่ parameter ตามที่ require ไว้ใน api document <br/>
+1.2 หากสำเร็จจะได้ Response มาเป็น status code 200 พร้อมกับชุดข้อมูลที่ได้ Request ไปหากไม่สำเร็จจะได้ status codes อื่นๆ มา เช่น 400, 404
+
+**2.google map api** <br/>
+รายละเอียด : เป็น api สำหรับการค้นหาสถานที่บน map ของ google
+
+วิธีการใช้งาน (api document)
+https://developers.google.com/maps
+
+2.1 ส่ง Request โดยส่งข้อมูล geolocation <br/>
+2.2 จะได้รับ response มาเป็น location บน google map
 
 #### Backend 
 ![](https://i.imgur.com/g0olILR.png) <br/>
