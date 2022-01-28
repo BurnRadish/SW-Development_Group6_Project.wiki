@@ -29,3 +29,11 @@
 - feature name : ชื่อ feature <br/>
 - type :  ประเภท add, edit, delete<br/>
 - description : คำอธิบายของการ commit<br/>
+
+**ตัวอย่างการใช้งาน**<br/>
+- feat : Find Restaurant : [edit] : แก้ไขฟังก์ชั่นการค้นหาโดยใช้ form input<br/>
+- feat : Find Hotel : [edit] : แก้ไขฟังก์ชั่นการค้นหาโดยใช้ form input<br/>
+- feat : Find Landmark : [edit] : แก้ไขฟังก์ชั่นการค้นหาโดยใช้ form input<br/>
+- feat : Review : [add] : เพิ่มข้อความและกล่องคอมเมนต์<br/>
+- feat : Review : [edit] : แก้ไขข้อความในกล่องคอมเมนต์<br/>
+- feat : Review : [delete] : ลบกล่องคอมเมนต์<br/>
