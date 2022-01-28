@@ -1,29 +1,3 @@
-* ทำการ Test API ด้วย POSTMAN
-* Deploy ระบบ
-#### Database :
-* ดึง Comment ของแต่ละสถานที่มาแสดง
-
-<br/>
-
-# Flow : หาร้านอาหาร
-#### User flow
-1. เลือกประเภทสถานที่เป็นร้านอาหาร
-2. ใส่ชื่อร้านอาหารที่ต้องการจะค้นหา
-3. เลือกร้านอาหาร
-4. แสดงข้อมูลร้านอาหาร
-
-![Imgur](https://i.imgur.com/1pqsiOD.jpg)
-
-
-#### UI flow
-![Imgur](https://i.imgur.com/Qao6V1c.jpg)
-
-## Acceptance test
-| Case No. | Case Name | Case Description | Input | Expected result |
-|--------------|------------------|------------------------|--------|-----------------------|
-| 1 | Search restaurant success | ใส่ชื่อค้นหาร้านอาหารที่ต้องการ | คำค้นหา (String) | แสดงรายชื่อร้านอาหารที่ตรงกับ input หรือใกล้เคียง |
-| 2 | Search restaurant fail | กรณีใส่คำค้นหาที่พัก แต่ไม่มีในระบบหรือใส่ชื่อผิด | คำค้นหา (String) | แสดง dialog message ว่า “ไม่พบร้านอาหารที่ค้นหากรุณาค้นใหม่อีกครั้ง” |
-
 ## Technical
 
 
