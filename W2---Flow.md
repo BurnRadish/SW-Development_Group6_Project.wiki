@@ -1,35 +1,3 @@
-## Technical
-
-
-##### Frontend
-![](https://i.imgur.com/jnhB1Od.png)
-+ ออกแบบ UI
-+ Coding Vue
-+ ออกแบบโครงสร้างและหน้าต่างๆ ประกอบไปด้วย Main.js, ResArea.js, Restaurant.js, ResDetail.js
-+ Test API ทดสอบ API โดยการส่ง Request และตรวจสอบผลลัพธ์ ประกอบไปด้วย
-  + Tour API -> API สำหรับดึงข้อมูลสถานที่
-  + Map -> API สำหรับแสดงผลลัพธ์แผนที่
-
-
-##### Backend
-![Imgur](https://i.imgur.com/3x2Pbc3.jpg)
-
-* เรียกใช้ router เพื่อทำการกำหนดเส้นทางการเชื่อมต่อ
-* ทำการสร้าง CRUD
-* Test ระบบ API ด้วย postman
-* Deploy ระบบ
-
-
-#### Database
-* ดึงข้อมูล Comment โดยส่งข้อมูล Comment ที่ ID ตรงกัน
-
-<br/>
-
-## Flow : รีวิวสถานที่
-
-#### User flow :
-![](https://i.imgur.com/f800Zhe.png)
-
 #### UI  Flow :
 ![](https://i.imgur.com/1AqIxzT.png)
 
