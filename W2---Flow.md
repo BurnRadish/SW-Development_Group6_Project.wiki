@@ -35,3 +35,22 @@
 
 ## Technical
 #### Frontend
+![](https://i.imgur.com/baFVCTO.png)
+* ออกแบบ UI ด้วย BootstrapVue
+* เขียนโค้ดด้วย Vue.js โดยแต่ละหน้าหลักจะประกอบไปด้วย
+Component
+Router ของหน้านั้นๆ
+หน้าหลัก Vue ประกอบไปด้วย Main.js, Result.js, Detail.js<br/>
+
+* Test API โดยการส่ง Request และตรวจสอบผลลัพธ์
+* ทดสอบการทำงาน
+* Deploy ระบบ
+
+#### Backend 
+![](https://i.imgur.com/g0olILR.png) <br/>
+* สร้าง route(api endpoint) เพื่อทำการกำหนดเส้นทางของการใช้งาน
+* ทำการสร้าง CRUD
+* ทำการ Test API ด้วย POSTMAN
+* Deploy ระบบ
+
+#### Database:
