@@ -1,6 +1,6 @@
 # Flow: หาสถานที่
 #### User flow
-![](https://i.imgur.com/4TOrLOA.png)
+![](https://i.imgur.com/HfecWpl.png)
 
 1. เลือกประเภทของสถานที่ ได้แก่
     - สถานที่ท่องเที่ยว
