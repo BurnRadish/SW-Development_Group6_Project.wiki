@@ -6,3 +6,6 @@
 * [Task 3 Commit message & Branch Strategy & Process](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-3)
   * [Git-Commit-Message](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Git-Commit-Message)
   * [Branching Strategy](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Branching-Strategy)
+* [Task 4 ](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-4)
+  * [Deployment](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Deployment)
+  * [Flow 1 ](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Flow-1)
