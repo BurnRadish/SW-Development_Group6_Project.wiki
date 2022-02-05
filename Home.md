@@ -3,5 +3,6 @@
 |----|:----:|:----:|
 |<img src="https://i.imgur.com/mEWTBTR.jpg" width="100"/>|นายปิยะ แก้วเกษ|62070121|
 |<img src="https://i.imgur.com/Xa0Btbj.jpg" width="100"/>|นายศุภกร กิติวัฒนากร|62070183|
+|<img src="https://i.imgur.com/C0qA78m.jpg" width="100"/>|นาย ศิวกร เปี่ยมงาม|62070180|
 ## Project Management tool for this project
 - [Trello](https://trello.com/b/B3gCsb24/sw-dev-group6)
