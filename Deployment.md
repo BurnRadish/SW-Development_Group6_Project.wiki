@@ -8,4 +8,7 @@ Vercel คือ Cloud Platform ที่ให้บริการทำ Stati
 #### ขั้นตอนในการ Deploy
 1. เข้าเว็บ Vercel.com และทำการ login บัญชี git
 2. เมื่อล็อกอินมาแล้วให้กด new project 
-
+3. หลังจากนั้น repository ในบัญชี git ของเราจะแสดงขึ้นมาเพื่อให้เราเลือก repo ที่จะ deploy ขึ้น 
+4. web host หลังจากเลือกแล้วกด import
+5. ทำการตั้งชื่อ project และเลือก FRAMEWORK PRESET (โดยปกติจะ Auto detect มาให้แล้ว)
+6. กด deploy และรอจนเสร็จ
