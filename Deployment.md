@@ -3,4 +3,4 @@
 
 Vercel คือ Cloud Platform ที่ให้บริการทำ Static Hosting Website ต่างๆ และสามารถทำ Serverless Functions บน Cloud รวมทั้งยังสามารถ Integrate และสร้าง Workflow ผ่าน GitHub เพื่อทำ Automated Deployment
 #### เหตุผลที่เลือก
-เพราะในการ deploy โปรเจคที่ framework มีลักษณะเป็น single page เมื่อทำการทดสอบบนเครื่องมักจะถูกจัดการโดย Router ทั้งหมด แต่เมื่อ deploy ขึ้น webhost ไป webhost ไม่สามารถ
+เพราะในการ deploy โปรเจคที่ framework มีลักษณะเป็น single page เมื่อทำการทดสอบบนเครื่องมักจะถูกจัดการโดย Router ทั้งหมด แต่เมื่อ deploy ขึ้น webhost ไป webhost ไม่สามารถรู้ได้ว่า endpoint ของเราคืออะไร ทำให้ประสบกับปัญหา Page not found เมื่อพยายามรีโหลดไปยังหน้าอื่นๆที่ไม่ใช่หน้าหลัก ทำให้เราต้องเข้าไป config เส้นทางด้วยตัวเองทำให้เสียเวลา และยุ่งยาก แต่ใน vercel จะไม่พบปัญหานี้ทำให้ง่ายต่อการ deploy และยัง auto detect repo update ตามการอัปเดตบน git ช่วยให้ประหยัดเวลาไม่ต้องคอยมา deploy ใหม่ด้วยตนเองอีกครั้งเมื่อมีการอัปเดต repo
