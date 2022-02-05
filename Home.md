@@ -2,5 +2,6 @@
 |รูปภาพ|ชื่อสมาชิก|รหัสนักศึกษา|
 |----|:----:|:----:|
 |<img src="https://i.imgur.com/mEWTBTR.jpg" width="100"/>|นายปิยะ แก้วเกษ|62070121|
+|<img src="https://i.imgur.com/Xa0Btbj.jpg" width="100"/>|นายศุภกร กิติวัฒนากร|62070183|
 ## Project Management tool for this project
 - [Trello](https://trello.com/b/B3gCsb24/sw-dev-group6)
