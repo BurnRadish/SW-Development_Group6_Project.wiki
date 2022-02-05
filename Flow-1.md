@@ -65,11 +65,11 @@ https://developers.google.com/maps
 2.2 จะได้รับ response มาเป็น location บน google map
 
 #### Backend 
-![](https://i.imgur.com/g0olILR.png) <br/>
+![](https://i.imgur.com/mXif5Vg.png) <br/>
 * สร้าง route(api endpoint) เพื่อทำการกำหนดเส้นทางของการใช้งาน
 * ทำการสร้าง CRUD
 * ทำการ Test API ด้วย POSTMAN
-* Deploy ระบบ
+* [Deploy](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Deployment) ระบบขึ้น Vercel
 
 #### Database:
 ![](https://i.imgur.com/xIWdNM4.png)
