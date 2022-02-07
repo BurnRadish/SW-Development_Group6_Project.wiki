@@ -1,3 +1,4 @@
 - [Git-Commit-Message](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Git-Commit-Message)
-
 - [Branching Strategy](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Branching-Strategy)
+- [Flow](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-2)
+- [Trello](https://trello.com/b/B3gCsb24/sw-dev-group6)
