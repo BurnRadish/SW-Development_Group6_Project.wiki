@@ -1,0 +1,2 @@
+- [Flow 1 การค้นหาสถานที่](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Flow-1)
+- [Flow 2 การรีวิว](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Flow-2)
