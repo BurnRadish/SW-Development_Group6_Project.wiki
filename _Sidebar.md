@@ -11,3 +11,5 @@
 * [Task 4 ](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-4)
   * [Deployment](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Deployment)
   * [Flow 1 ](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Flow-1)
+  * [Trello](https://trello.com/b/B3gCsb24/sw-dev-group6)
+  * [Coding with team](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-3)
