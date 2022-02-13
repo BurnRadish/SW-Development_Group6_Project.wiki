@@ -14,3 +14,4 @@
   * [Trello](https://trello.com/b/B3gCsb24/sw-dev-group6)
   * [Coding with team](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-3)
   * [Acceptance Test](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Acceptance-Test)
+  * [Demo project](https://youtu.be/b7o7jW2ARHI)
