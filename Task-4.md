@@ -3,3 +3,4 @@
 * [Flow 1](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Flow-1)
 * [Trello](https://trello.com/b/B3gCsb24/sw-dev-group6)
 * [Acceptance Test](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Acceptance-Test)
+* [Demo project](https://youtu.be/b7o7jW2ARHI)
