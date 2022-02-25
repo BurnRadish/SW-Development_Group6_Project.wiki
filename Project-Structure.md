@@ -68,3 +68,73 @@
             "fee": {
                 "thai_child": "",
                 "thai_adult": "",
+                "foreigner_child": "",
+                "foreigner_adult": ""
+            },
+            "targets": null
+        },
+        "location": {
+            "address": "",
+            "sub_district": "ช้างเผือก",
+            "district": "เมืองเชียงใหม่",
+            "province": "เชียงใหม่",
+            "postcode": "50300"
+        },
+        "contact": {
+            "phones": [
+                "0 5322 3065"
+            ],
+            "mobiles": null,
+            "fax": null,
+            "emails": null,
+            "urls": null
+        },
+        "thumbnail_url": "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/Thumbnail/P03000001.jpeg",
+        "web_picture_urls": [
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/Picture/P03000001_1.jpeg",
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/Picture/P03000001_2.jpeg",
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/Picture/P03000001_3.jpeg"
+        ],
+        "mobile_picture_urls": [
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/PictureMob/P03000001_1.jpeg",
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/PictureMob/P03000001_2.jpeg",
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/PictureMob/P03000001_3.jpeg"
+        ],
+        "facilities": null,
+        "services": null,
+        "payment_methods": null,
+        "how_to_travel": "",
+        "opening_hours": {
+            "open_now": false,
+            "periods": [
+                {
+                    "open": {
+                        "day": 1,
+                        "time": "0800"
+                    },
+                    "close": {
+                        "day": 1,
+                        "time": "1800"
+                    }
+                },
+                {
+                    "open": {
+                        "day": 2,
+                        "time": "0800"
+                    },
+                    "close": {
+                        "day": 2,
+                        "time": "1800"
+                    }
+                },
+                {
+                    "open": {
+                        "day": 3,
+                        "time": "0800"
+                    },
+                    "close": {
+                        "day": 3,
+                        "time": "1800"
+                    }
+                },
+
