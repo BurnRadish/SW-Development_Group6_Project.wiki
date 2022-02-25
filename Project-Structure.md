@@ -338,6 +338,75 @@ Responsibility
             "introduction": "ด้วยห้องพักเหนือระดับ พร้อมกับภัตตาคารมากมายและสิ่งอำนวยความสะดวกทางธุรกิจชั้นยอด ทำให้โรงแรมอมารี ดอนเมืองเป็นตัวเลือกยอดนิยมของทั้งนักธุรกิจและนักท่องเที่ยว โดยห้องพักที่ได้รับการตกแต่งอย่างดี 423 ห้องเพียบพร้อมไปด้วยความสะดวกสบาย ขณะที่ภัตตาคารในโรงแรมก็เหมาะสำหรับใช้จัดงานทุกชนิด ตั้งแต่ปาร์ตี้ส่วนตัวไปจนถึงงานฉลองสุดอลังการ",
             "detail": "ด้วยห้องพักเหนือระดับ พร้อมกับภัตตาคารมากมายและสิ่งอำนวยความสะดวกทางธุรกิจชั้นยอด ทำให้โรงแรมอมารี ดอนเมืองเป็นตัวเลือกยอดนิยมของทั้งนักธุรกิจและนักท่องเที่ยว โดยห้องพักที่ได้รับการตกแต่งอย่างดี 423 ห้องเพียบพร้อมไปด้วยความสะดวกสบาย ขณะที่ภัตตาคารในโรงแรมก็เหมาะสำหรับใช้จัดงานทุกชนิด ตั้งแต่ปาร์ตี้ส่วนตัวไปจนถึงงานฉลองสุดอลังการ",
             "accommodation_types": [
+                {
+                    "code": "18",
+                    "description": "โรงแรมที่จดทะเบียน"
+                }
+            ],
+            "register_license_id": "มทท.202-003-590015-3",
+            "hotel_star": "4",
+            "display_checkin_time": "15:00",
+            "display_checkout_time": "12:00",
+            "number_of_rooms": 423,
+            "price_range": "2000 - 4500"
+        },
+        "location": {
+            "address": "333 ถนนเชิดวุฒิกาศ",
+            "sub_district": "ดอนเมือง",
+            "district": "ดอนเมือง",
+            "province": "กรุงเทพมหานคร",
+            "postcode": "10210"
+        },
+        "contact": {
+            "phones": [
+                "02-566-1020"
+            ],
+            "mobiles": null,
+            "fax": "02-566-1941",
+            "emails": [
+                "reservations@airport.amari.com"
+            ],
+            "urls": [
+                "www.amari.com/donmuang"
+            ]
+        },
+        "thumbnail_url": "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/Thumbnail/P02000001.jpeg",
+        "web_picture_urls": [
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/Picture/P02000001_1.jpeg"
+        ],
+        "mobile_picture_urls": [
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/PictureMob/P02000001_1.jpeg"
+        ],
+        "facilities": [
+            {
+                "code": "PK",
+                "description": "ที่จอดรถ"
+            }
+        ],
+        "services": null,
+        "payment_methods": [
+            {
+                "code": "CR",
+                "description": "บัตรเครดิต"
+            },
+            {
+                "code": "CS",
+                "description": "เงินสด"
+            }
+        ],
+        "how_to_travel": "",
+        "destination": "กรุงเทพมหานคร",
+        "tags": null,
+        "standard": "มาตรฐานที่พักเพื่อการท่องเที่ยวประเภทโรงแรม ระดับ 1-4 ดาว",
+        "awards": [
+            ""
+        ],
+        "update_date": "2020-01-13T14:51:01.173",
+        "rooms": null,
+        "hit_score": null
+    }
+}
+```
 
 
 
