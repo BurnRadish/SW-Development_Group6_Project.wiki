@@ -271,5 +271,73 @@ Responsibility
             "mobiles": null,
             "fax": null,
             "emails": null,
+            "urls": null
+        },
+        "thumbnail_url": "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/Thumbnail/P08000001.jpeg",
+        "web_picture_urls": [
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/Picture/P08000001_1.jpeg"
+        ],
+        "mobile_picture_urls": [
+            "https://tatapi.tourismthailand.org/tatfs/Image/CustomPOI/PictureMob/P08000001_1.jpeg"
+        ],
+        "facilities": null,
+        "services": null,
+        "payment_methods": [
+            {
+                "code": "CS",
+                "description": "เงินสด"
+            }
+        ],
+        "how_to_travel": "",
+        "opening_hours": {
+            "open_now": null,
+            "periods": null,
+            "weekday_text": {
+                "day1": null,
+                "day2": null,
+                "day3": null,
+                "day4": null,
+                "day5": null,
+                "day6": null,
+                "day7": null
+            },
+            "special_close_text": ""
+        },
+        "destination": "กรุงเทพมหานคร",
+        "tags": null,
+        "standard": "มาตรฐานการบริการอาหารเพื่อการท่องเที่ยว",
+        "awards": [
+            ""
+        ],
+        "michelins": null,
+        "update_date": "2019-09-23T14:45:25.763",
+        "area": "เยาวราช",
+        "hit_score": null
+    }
+}
+```
+
+### TAT API Web Service API : GetAccommodationDetail
+เป็น API สำหรับค้นหาข้อมูลสถานที่พัก โดยทำการส่งข้อมูล latitude longitude และชื่อสถานที่ที่ผู้ใช้ต้องการค้นหาไปยัง TAT API เพื่อนำไปค้นหาข้อมูลที่สอดคล้องกับผู้ใช้งานต้องการแล้วนำมาแสดงผลบนฝั่ง frontend โดยข้อมูลที่ได้รับจะเป็นรูปแบบ json ดังตัวอย่างข้างล่าง
+
+```json
+{
+    "result": {
+        "place_id": "P02000001",
+        "place_name": "อมารี ดอนเมือง แอร์พอร์ต กรุงเทพ",
+        "latitude": 13.920694,
+        "longitude": 100.600622,
+        "sha": {
+            "sha_name": "อมารี ดอนเมือง แอร์พอร์ต กรุงเทพฯ",
+            "sha_type_code": "2",
+            "sha_type_description": "โรงแรมและที่พัก สถานที่จัดการประชุม",
+            "sha_cate_id": "3",
+            "sha_cate_description": "SHA Extra+"
+        },
+        "place_information": {
+            "introduction": "ด้วยห้องพักเหนือระดับ พร้อมกับภัตตาคารมากมายและสิ่งอำนวยความสะดวกทางธุรกิจชั้นยอด ทำให้โรงแรมอมารี ดอนเมืองเป็นตัวเลือกยอดนิยมของทั้งนักธุรกิจและนักท่องเที่ยว โดยห้องพักที่ได้รับการตกแต่งอย่างดี 423 ห้องเพียบพร้อมไปด้วยความสะดวกสบาย ขณะที่ภัตตาคารในโรงแรมก็เหมาะสำหรับใช้จัดงานทุกชนิด ตั้งแต่ปาร์ตี้ส่วนตัวไปจนถึงงานฉลองสุดอลังการ",
+            "detail": "ด้วยห้องพักเหนือระดับ พร้อมกับภัตตาคารมากมายและสิ่งอำนวยความสะดวกทางธุรกิจชั้นยอด ทำให้โรงแรมอมารี ดอนเมืองเป็นตัวเลือกยอดนิยมของทั้งนักธุรกิจและนักท่องเที่ยว โดยห้องพักที่ได้รับการตกแต่งอย่างดี 423 ห้องเพียบพร้อมไปด้วยความสะดวกสบาย ขณะที่ภัตตาคารในโรงแรมก็เหมาะสำหรับใช้จัดงานทุกชนิด ตั้งแต่ปาร์ตี้ส่วนตัวไปจนถึงงานฉลองสุดอลังการ",
+            "accommodation_types": [
+
 
 
