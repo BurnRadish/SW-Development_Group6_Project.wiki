@@ -204,4 +204,72 @@
                     "time": "08:00 - 18:00"
                 },
                 "day7": {
+                    "day": "อาทิตย์",
+                    "time": "08:00 - 18:00"
+                }
+            },
+            "special_close_text": ""
+        },
+        "destination": "เชียงใหม่",
+        "tags": null,
+        "update_date": "2022-02-17T14:08:51.367",
+        "hit_score": null
+    }
+}
+```
+
+### TAT API Web Service API : GetRestaurantDetail
+เป็น API สำหรับค้นหาข้อมูลร้านอาหาร โดยทำการส่งข้อมูล latitude longitude และชื่อสถานที่ที่ผู้ใช้ต้องการค้นหาไปยัง TAT API เพื่อนำไปค้นหาข้อมูลที่สอดคล้องกับผู้ใช้งานต้องการแล้วนำมาแสดงผลบนฝั่ง frontend โดยข้อมูลที่ได้รับจะเป็นรูปแบบ json ดังตัวอย่างข้างล่าง
+Responsibility
+
+```json
+{
+    "result": {
+        "place_id": "P08000001",
+        "place_name": "อัลโดส์",
+        "latitude": 13.72042,
+        "longitude": 100.528338,
+        "sha": {
+            "sha_name": "",
+            "sha_type_code": "",
+            "sha_type_description": "",
+            "sha_cate_id": "",
+            "sha_cate_description": ""
+        },
+        "place_information": {
+            "introduction": "",
+            "detail": "",
+            "restaurant_types": [
+                {
+                    "code": "60",
+                    "description": "จัดเลี้ยงบริษัท"
+                },
+                {
+                    "code": "61",
+                    "description": "ดินเนอร์แบบทางการ"
+                },
+                {
+                    "code": "66",
+                    "description": "ผับและบาร์"
+                },
+                {
+                    "code": "68",
+                    "description": "โรแมนติก เดตแรก"
+                }
+            ],
+            "cuisine_types": null
+        },
+        "location": {
+            "address": "",
+            "sub_district": "ยานนาวา",
+            "district": "สาทร",
+            "province": "กรุงเทพมหานคร",
+            "postcode": "10120"
+        },
+        "contact": {
+            "phones": null,
+            "mobiles": null,
+            "fax": null,
+            "emails": null,
+
 
