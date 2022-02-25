@@ -15,3 +15,6 @@
   * [Coding with team](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-3)
   * [Acceptance Test](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Acceptance-Test)
   * [Demo & Reviews](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Demo-&-Reviews)
+* [Task 5 Project Structure & Testing Strategies and Tools Libs Frameworks](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-5)
+  * [Project Structure](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Project-Structure)
+  
