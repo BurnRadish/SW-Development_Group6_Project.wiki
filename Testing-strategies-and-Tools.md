@@ -15,3 +15,6 @@ npm run test
 
 #### Component test
 1. searchBar test ทดสอบการใส่ input และทดสอบค่าของ v-model ของ component searchBar ว่าทำงานได้ถูกต้องหรือไม่
+![](https://i.imgur.com/XtA10RK.png)<br/>
+### Result<br/>
+![](https://i.imgur.com/lnEcAzc.png)
