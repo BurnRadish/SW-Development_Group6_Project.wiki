@@ -11,7 +11,7 @@ npm run test
 
 ## Testing Structure
 
-#### Unit test
+#### Integration test
 1. searchBar.vue
     * ทดสอบการกรอกข้อมูล keyword ลงในช่อง input 
     * ทดสอบการเลือกข้อมูลใน Combobox ว่ามีค่าถูกต้องหรือไม่
