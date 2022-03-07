@@ -12,9 +12,15 @@ npm run test
 ## Testing Structure
 
 #### Unit test
+1. searchBar.vue
+    * ทดสอบการกรอกข้อมูล keyword ลงในช่อง input 
+    * ทดสอบการเลือกข้อมูลใน Combobox ว่ามีค่าถูกต้องหรือไม่
+    * ทดสอบการกด Button
+    * ตรวจสสอบ Url หลังการกดปุ่มว่ามีความถูกต้องหรือไม่ <br/>
 
 #### Component test
-1. searchBar test ทดสอบการใส่ input และทดสอบค่าของ v-model ของ component searchBar ว่าทำงานได้ถูกต้องหรือไม่
-![](https://i.imgur.com/XtA10RK.png)<br/>
-### Result<br/>
-![](https://i.imgur.com/lnEcAzc.png)
+1. searchBar.vue
+    * มีการ Render Selection ออกมา
+    * ใน Selection มีเมนูให้เลือก 3 ชนิด
+    * มีการ Render ช่อง Input
+    * มีการ Render Button
