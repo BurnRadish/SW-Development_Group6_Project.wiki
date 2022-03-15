@@ -58,3 +58,8 @@
 
 **ตัวอย่าง** <br/>
 `- System : เพิ่ม package Bootstrap Icon สำหรับเรียกใช้งาน icon ของ bootstrap`
+
+### การจัดการ Test
+
+**ใช้รูปแบบ** <br/>
+`- Test : [type] :[description]`
