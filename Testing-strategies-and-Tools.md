@@ -4,7 +4,7 @@
 
 ## Testing Structure
 
-#### Unit test
+### Unit test
 1. searchBar.vue
     * ทดสอบการกรอกข้อมูล keyword ลงในช่อง input 
     * ทดสอบการเลือกข้อมูลใน Combobox ว่ามีค่าถูกต้องหรือไม่
@@ -14,7 +14,7 @@
 ![image](https://user-images.githubusercontent.com/41195318/158396187-ac0ddbad-0779-4313-95cd-fa4e92d2b38f.png)
 
 
-#### Component test
+### Component test
 1. searchBar.vue
     * มีการ Render Selection ออกมา
     * ใน Selection มีเมนูให้เลือก 3 ชนิด
