@@ -29,3 +29,16 @@
 2. ติดตั้ง dependency สำหรับ backend
     - ทำการติดตั้ง dependency สำหรับ backend โดยการใช้คำสั่ง “cd backend” เพื่อไป folder ของ backend แล้วทำการใช้คำสั่ง “npm install”
 3. ทำการสร้าง environment ไฟล์
+    - ทำการสร้างไฟล์ .env
+4. ทำการตั้งค่า environment ไฟล์
+    - ทำการกำหนดค่าตัวแปร mongoDB = “ลิงค์ cloud database” ภายในไฟล์ .env
+5. ทำการรัน server
+    - ใช้คำสั่ง “npm start” ใน folder “backend”
+6. ทำการทดสอบ Unit test
+    - ทดสอบโดยการใช้คำสั่ง “npm run test”
+7.ทำการเก็บผลลัพธ์การทดสอบ Unit Test
+    - เก็บผลลัพธ์การทดสอบจาก Console Log
+8. Deploy ระบบ
+    - ทำการ Deploy ระบบด้วย vercel
+9. แจ้งเตือน Notification
+    - Vercel ทำการแจ้งเตือนผ่าน E-mail ว่า deploy สำเร็จแล้ว
