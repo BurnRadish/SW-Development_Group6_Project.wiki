@@ -9,3 +9,15 @@
     - สร้างไฟล์ cypress.env.json
 4.กำหนดค่าในไฟล์ .env
     - กำหนดค่าตัวแปร VUE_API_KEY = “ลิงค์ tat api key” ภายในไฟล์ .env
+5.กำหนดค่าในไฟล์ cypress.env.json
+    - กำหนดค่าตัวแปร token = “ลิงค์ tat api key” ภายในไฟล์ cypress.env.json
+6. ทำการทดสอบ Unit Test
+    - ทำการทดสอบ Unit Testing โดยใช้คำสั่ง “npm run test:unit”
+8. ทำการเก็บผลลัพธ์การทดสอบ Unit Test
+    - เก็บผลลัพธ์การทดสอบจาก Console Log
+9. ทำการทดสอบ Component Test และ E2E Test
+    - ทำการทดสอบ Component Testing และ E2E โดยใช้ Cypress โดยรันคำสั่ง npx cypress run
+10. ทำการเก็บผลลัพธ์การทดสอบจากการทำ Component Test และ E2E Test
+    - เก็บผลลัพธ์ในรูปแบบไฟล์วิดีโอและ Log
+11. Deploy ระบบ
+
