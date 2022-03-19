@@ -27,9 +27,22 @@
     * มีการ Render Button
 #### SearchBar Result
 ![image](https://user-images.githubusercontent.com/41195318/158395423-7bb6c612-8799-4e3e-addc-1b401d069e7c.png)
+
 2. Result.vue & Detail.vue
     * มีการเช็คว่า ในหน้ามี Render หน้าถูกต้อง
     * มีข้อมูล card ไปหน้าต่อไป
     * หน้า Render มาถูกต้อง
 ### Resultpage : Result 
 ![image](https://i.imgur.com/s94DGTV.png)
+### Detailpage : Result 
+![image](https://i.imgur.com/5LHzUcb.png)
+
+3. CardComponentTest&ReviewBox
+   * มีการตรวจเช็คCard.vue ว่า Render ถูกต้อง
+   * มีการ Review ในหน้า detail ว่า render ถูกต้อง
+### CardComponentTest: Result 
+![image](https://i.imgur.com/7grio5E.png)
+### DetailpageReviewBox : Result 
+![image](https://i.imgur.com/O3M8awZ.png)
+## E2E Test Result
+![image](https://user-images.githubusercontent.com/41195318/158390309-efc6b580-2778-4898-94b8-68722047c591.png)
