@@ -46,3 +46,14 @@
 ![image](https://i.imgur.com/O3M8awZ.png)
 ## E2E Test Result
 ![image](https://user-images.githubusercontent.com/41195318/158390309-efc6b580-2778-4898-94b8-68722047c591.png)
+![](https://i.imgur.com/Ictxxh6.gif)
+## API Test
+1. ค้นหา `restaurant (/restaurant/{place_id})` ด้วย place_id ที่ถูกต้อง
+    - Status เท่ากับ 200
+    - ค่าที่ได้รับกลับมาเป็น Object
+2. ค้นหา `accommodation(/accommodation/{place_id})` ด้วย place_id ที่ถูกต้อง
+    - Status เท่ากับ 200
+    - ค่าที่ได้รับกลับมาเป็น Object
+3. ค้นหา `attraction(/attraction/{place_id})` ด้วย place_id ที่ถูกต้อง
+    - Status เท่ากับ 200
+    - ค่าที่ได้รับกลับมาเป็น Object
