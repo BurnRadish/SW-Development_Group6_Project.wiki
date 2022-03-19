@@ -36,7 +36,7 @@
     - ใช้คำสั่ง “npm start” ใน folder “backend”
 6. ทำการทดสอบ Unit test
     - ทดสอบโดยการใช้คำสั่ง “npm run test”
-7.ทำการเก็บผลลัพธ์การทดสอบ Unit Test
+7. ทำการเก็บผลลัพธ์การทดสอบ Unit Test
     - เก็บผลลัพธ์การทดสอบจาก Console Log
 8. Deploy ระบบ
     - ทำการ Deploy ระบบด้วย vercel
