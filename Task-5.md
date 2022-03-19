@@ -23,7 +23,7 @@
 |----|----|----|----|
 |1|kns44|9%|5%|
 |2|IJerickoZ|28%| 23%|
-|3|it62070180|xx %| 12%|
-|4|Supakorndev|xx %| 9%|
-|5|BurnRadish|xx %| 43%|
-|6|OverEarth12|xx %| 6%|
+|3|it62070180|13%| 15%|
+|4|Supakorndev|13%| 11%|
+|5|BurnRadish|22%| 23%|
+|6|OverEarth12|14%| 9%|
