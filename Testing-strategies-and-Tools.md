@@ -57,3 +57,14 @@
 3. ค้นหา `attraction(/attraction/{place_id})` ด้วย place_id ที่ถูกต้อง
     - Status เท่ากับ 200
     - ค่าที่ได้รับกลับมาเป็น Object
+4. ค้นหา `restaurant (/restaurant/{place_id})` ด้วย place_id ที่ไม่ถูกต้อง 
+    - Status เท่ากับ 404
+5. ค้นหา `accommodation(/accommodation/{place_id})` ด้วย place_id ที่ไม่ถูกต้อง
+    - Status เท่ากับ 404
+6. ค้นหา `attraction(/attraction/{place_id})` ด้วย place_id ที่ไม่ถูกต้อง
+    - Status เท่ากับ 404
+### API Test Result
+![image](https://user-images.githubusercontent.com/41195318/158398291-36fae7c1-a9b4-498c-84a7-82e2aeee0098.png)
+## Code Coverage
+### Frontend
+![image](https://user-images.githubusercontent.com/41195318/158393848-f2cd3fc2-2245-4087-bc4f-34249dd35955.png)
