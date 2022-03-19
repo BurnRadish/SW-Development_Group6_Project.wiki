@@ -18,4 +18,5 @@
 * [Task 5 Project Structure & Testing Strategies and Tools Libs Frameworks](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-5)
   * [Project Structure](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Project-Structure)
   * [Testing strategies and Tools](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Testing-strategies-and-Tools)
+* [Task 6 Design pipeline](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-6)
   
