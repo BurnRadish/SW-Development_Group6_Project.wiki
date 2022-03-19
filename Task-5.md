@@ -7,7 +7,7 @@
 
 ## Task 5
 - [Project Structure](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Project-Structure)
-
+- [Testing strategies and Tools](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Testing-strategies-and-Tools)
 ### สรุป Line change และ จำนวน commit ของ WIKI
 |No.|Name|Line Change (%)|No. of Commit (%)|
 |----|----|----|----|
