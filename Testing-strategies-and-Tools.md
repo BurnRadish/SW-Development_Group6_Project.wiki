@@ -15,6 +15,11 @@
 
 
 ### Component test
+### 2.backendApi
+ทดสอบการทำงาน get ของทาง server backend
+ทดสอบผลลัพธ์ status กรณีไม่พบข้อมูลที่หา
+### backendApi Result
+![Imgur](https://i.imgur.com/EPRwu1Q.png)
 1. searchBar.vue
     * มีการ Render Selection ออกมา
     * ใน Selection มีเมนูให้เลือก 3 ชนิด
@@ -22,3 +27,9 @@
     * มีการ Render Button
 #### SearchBar Result
 ![image](https://user-images.githubusercontent.com/41195318/158395423-7bb6c612-8799-4e3e-addc-1b401d069e7c.png)
+2. Result.vue & Detail.vue
+    * มีการเช็คว่า ในหน้ามี Render หน้าถูกต้อง
+    * มีข้อมูล card ไปหน้าต่อไป
+    * หน้า Render มาถูกต้อง
+### Resultpage : Result 
+![image](https://i.imgur.com/s94DGTV.png)
