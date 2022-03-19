@@ -18,3 +18,10 @@
 |5|BurnRadish|21%| 22%|
 |6|OverEarth12|14%| 9%|
 
+### สรุป Line change และ จำนวน commit ของ Code
+|No.|Name|Line Change (%)|No. of Commit (%)|
+|----|----|----|----|
+|1|kns44|9%|5%|
+|2|IJerickoZ|28%| 23%|
+
+
