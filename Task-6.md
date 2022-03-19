@@ -1,0 +1,1 @@
+### สรุป Line change และ จำนวน commit ของ WIKI
