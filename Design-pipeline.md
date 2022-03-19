@@ -20,4 +20,12 @@
 10. ทำการเก็บผลลัพธ์การทดสอบจากการทำ Component Test และ E2E Test
     - เก็บผลลัพธ์ในรูปแบบไฟล์วิดีโอและ Log
 11. Deploy ระบบ
-
+    - ทำการ Deploy ระบบด้วย vercel
+12. แจ้งเตือน Notification
+    - Vercel ทำการแจ้งเตือนผ่าน E-mail ว่า deploy สำเร็จแล้ว
+### Back end pipeline design
+1. ทำการ clone project จาก github
+    - ทำการ clone จาก branch ‘master’ จาก project ‘https://github.com/BurnRadish/SW-Development_Group6_Project.git’
+2. ติดตั้ง dependency สำหรับ backend
+    - ทำการติดตั้ง dependency สำหรับ backend โดยการใช้คำสั่ง “cd backend” เพื่อไป folder ของ backend แล้วทำการใช้คำสั่ง “npm install”
+3. ทำการสร้าง environment ไฟล์
