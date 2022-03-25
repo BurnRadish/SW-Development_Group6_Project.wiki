@@ -33,6 +33,14 @@ npm run test
 ![Imgur](https://i.imgur.com/EPRwu1Q.png)
 
 ### Component test
+
+#### คำสั่ง การรัน Test โดย Cypress
+
+```
+cd frontend
+npx cypress run
+```
+
 1. searchBar.vue
     * มีการ Render Selection ออกมา
     * ใน Selection มีเมนูให้เลือก 3 ชนิด
