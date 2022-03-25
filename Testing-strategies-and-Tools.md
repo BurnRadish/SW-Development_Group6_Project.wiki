@@ -10,11 +10,16 @@
     * ทดสอบการเลือกข้อมูลใน Combobox ว่ามีค่าถูกต้องหรือไม่
     * ทดสอบการกด Button
     * ตรวจสสอบ Url หลังการกดปุ่มว่ามีความถูกต้องหรือไม่ <br/>
+
+### คำสั่ง test
+```
+cd frontend
+npm run test
+```
+
 #### SearchBar Result
 ![image](https://user-images.githubusercontent.com/41195318/158396187-ac0ddbad-0779-4313-95cd-fa4e92d2b38f.png)
 
-
-### Component test
 ### 2.backendApi
 ทดสอบการทำงาน get ของทาง server backend
 ทดสอบผลลัพธ์ status กรณีไม่พบข้อมูลที่หา
@@ -27,6 +32,7 @@ npm run test
 ### backendApi Result
 ![Imgur](https://i.imgur.com/EPRwu1Q.png)
 
+### Component test
 1. searchBar.vue
     * มีการ Render Selection ออกมา
     * ใน Selection มีเมนูให้เลือก 3 ชนิด
