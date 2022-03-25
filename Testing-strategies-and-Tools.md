@@ -14,7 +14,7 @@
 ### คำสั่ง test
 ```
 cd frontend
-npm run test
+npm run test:unit
 ```
 
 #### SearchBar Result
