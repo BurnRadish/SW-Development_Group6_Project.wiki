@@ -18,8 +18,15 @@
 ### 2.backendApi
 ทดสอบการทำงาน get ของทาง server backend
 ทดสอบผลลัพธ์ status กรณีไม่พบข้อมูลที่หา
+
+### คำสั่ง test
+```
+cd backend
+npm run test
+```
 ### backendApi Result
 ![Imgur](https://i.imgur.com/EPRwu1Q.png)
+
 1. searchBar.vue
     * มีการ Render Selection ออกมา
     * ใน Selection มีเมนูให้เลือก 3 ชนิด
