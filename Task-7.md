@@ -3,6 +3,7 @@
 - [สรุปการสร้าง Docker](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-7#%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-dockerfile)
 - [Link docker hub](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-7#dockerhub-link)
 - [สรุป Best practices](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-7#%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87-best-practices-for-writing-dockerfiles)
+- [สรุป Line change](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-7#%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-line-change-%E0%B9%81%E0%B8%A5%E0%B8%B0-%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99-commit-%E0%B8%82%E0%B8%AD%E0%B8%87-wiki)
 
 ## Design Pipeline (Updated)
 ### Frontend
@@ -261,13 +262,13 @@ pipeline {
 ```docker build -t backend .```
 ```docker run -d -p 3000:3000 backend```
 
-### Dockerhub Link:
+### Dockerhub Link
 #### Frontend
 https://hub.docker.com/r/ijerickoz/team-6-fronend-1.0
 #### Backend
 https://hub.docker.com/repository/docker/siwakorn62070180/team-6-backend
 
-### สรุปเอกสารเรื่อง Best practices for writing Dockerfiles
+## สรุปเอกสารเรื่อง Best practices for writing Dockerfiles
 1. สร้าง Container ชั่วคราวไว้
 2. ทำความเข้าใจกับ Build Context
 3. สร้าง Pipe ให้กับ Dockerfile ผ่าน stdin 
