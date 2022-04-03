@@ -145,3 +145,13 @@ pipeline {
         stage('Pull code') {
             steps {
                 checkout scm
+
+
+
+* Line#1: กำหนดสภาพแวดล้อมให้ใช้เป็น node เวอร์ชั่นล่าสุด
+* Line#3: กำหนด Working Directory ให้กับ Docker ที่ Path /sdte-tnku-backend
+* Line#5: Copies file ไฟล์ที่ขึ้นต้นด้วย package และทลงท้ายด้วย .json มาที่ Docker Path /sdte-tnku-backend
+* Line#7: สั่งให้ติดตั้ง package ตามไฟล์ที่คัดลอกมา
+* Line#9: Copy source code ทั้งหมดไปที่ Docker Path /server
+* Line#11: กำหนด port ไว้ที่ 3000
+* Line#13: รัน server ด้วยโดย node ชื่อไฟล์เป็น index.js
