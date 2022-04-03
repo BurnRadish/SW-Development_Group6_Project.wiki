@@ -10,7 +10,7 @@
 #### 1. Pull code
 - ทำการ pull code มาจากโปรเจคโดยใช้ checkout SCM
 #### 2. Download dependency
-ทำการติดตั้ง dependency สำหรับฝั่ง backend
+- ทำการติดตั้ง dependency สำหรับฝั่ง backend
 #### 3.ทำการสร้าง environment ไฟล์
     - สร้างไฟล์ .env
     - สร้างไฟล์ cypress.env.json
