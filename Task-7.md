@@ -1,4 +1,4 @@
-- [Design pipeline](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-7#design-pipeline-updated)
+- [Design pipeline (updated)](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-7#design-pipeline-updated)
 - [สรุป build Jenkins](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-7#%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%B2%E0%B8%A3-build-jenkins)
 - [สรุปการสร้าง Docker](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-7#%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-dockerfile)
 - [Link docker hub](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-7#dockerhub-link)
