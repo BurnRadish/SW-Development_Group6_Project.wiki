@@ -163,3 +163,9 @@ pipeline {
 https://hub.docker.com/r/ijerickoz/team-6-fronend-1.0
 #### Backend
 https://hub.docker.com/repository/docker/siwakorn62070180/team-6-backend
+
+### สรุปเอกสารเรื่อง Best practices for writing Dockerfiles
+1. สร้าง Container ชั่วคราวไว้
+2. ต้องความเข้าใจว่า เมื่อทำการรัน docker build โฟลเดอร์ปัจจุบันจะเป็น build context โดยทันที Dockerfile จะถูกนับว่าอยู่ในโฟลเดอร์นี้
+3. สร้าง Pipe ให้กับ Dockerfile ผ่าน stdin เพื่อที่จะสามารถ Build ได้โดยไม่ต้องเขียน Dockerfile ลง Disk หรือเวลาเมื่อ Dockerfile ถูกสร้าง แล้วไม่ต้องการให้เก็บไว้
+4. เมื่อจะแยกไฟล์ที่ไม่ต้องการออกจากการ Build ให้ใช้ .dockerignore ในการ ignore ไฟล์ที่ไม่ต้องการไป
