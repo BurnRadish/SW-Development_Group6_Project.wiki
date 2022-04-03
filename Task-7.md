@@ -146,6 +146,139 @@ pipeline {
             steps {
                 checkout scm
 
+            }
+        }
+        stage('Download dependency') {
+            steps {
+                dir("sdte-tnku"){
+                    dir("backend"){
+                        sh 'npm install'   
+                    }   
+                }
+            }
+        }
+        stage("Run unit test"){
+            steps {
+                dir("sdte-tnku"){
+                    dir("backend"){
+                        sh 'npm run test'   
+                    }
+                }
+            }
+        }
+        stage("Create unit test report"){
+            steps {
+                publishHTML([
+                    allowMissing: false, 
+                    alwaysLinkToLastBuild: false, 
+                    keepAll: false, 
+                    reportDir: './sdte-tnku/backend/mochawesome-report', 
+                    reportFiles: 'mochawesome.html', 
+                    reportName: 'Unit test report', 
+                    reportTitles: ''
+                ])
+            }
+        }
+        stage("Create coverage test"){
+            steps {
+                dir("sdte-tnku"){
+                    dir("backend"){
+                        sh 'npm run test:coverage'   
+                    }
+                }
+            }
+        }
+        stage("Create coverage report"){
+            steps {
+                publishHTML([
+                    allowMissing: false, 
+                    alwaysLinkToLastBuild: false, 
+                    keepAll: false, 
+                    reportDir: './sdte-tnku/backend/coverage', 
+                    reportFiles: 'index.html', 
+                    reportName: 'Coverage report', 
+                    reportTitles: ''
+                ])
+            }
+        }
+        stage("Deploy"){
+            steps {
+                echo "Waiting for vercel to deploy"
+            }
+        }
+        stage("Notification"){
+            steps {
+                echo 'Waiting for email notification'
+            }
+        }
+    }
+}
+
+## สรุปการ Build Jenkins
+### Frontend
+|    Date   | Build | Build success | Build fail |
+|:---------:|:-----:|:-------------:|:----------:|
+| 1/4/2022 |   7   |       2       |      5     |
+| 2/4/2022 |   7   |       2       |      5     |
+### Backend
+|    Date   | Build | Build success | Build fail |
+|:---------:|:-----:|:-------------:|:----------:|
+| 30/3/2022 |   7   |       5       |      2     |
+
+## สรุปการสร้าง Dockerfile
+### Frontend
+
+![image](https://user-images.githubusercontent.com/41195318/161385447-cf3ebb6b-158d-4d44-9680-e0e5d10e11f0.png)
+* Line#1: กำหนดสภาพแวดล้อมให้ใช้เป็น node เวอร์ชั่น 16.14
+* Line#3: สั่งให้ติดตั้ง package http-server
+* Line#5: กำหนด Working Directory ให้กับ Docker ที่ Path /app
+* Line#7: Copies file ไฟล์ที่ขึ้นต้นด้วย package และทลงท้ายด้วย .json มาที่ Docker Path /app
+* Line#9: สั่งให้ติดตั้ง package ตามไฟล์ที่คัดลอกมา
+* Line#11: Copy source code ทั้งหมดไปที่ Docker Path /app
+* Line#13: สั่ง Build Source Code
+* Line#15: กำหนด port ไว้ที่ 8080
+* Line#17: สั่งรัน website
+```docker build -t frontend .```
+```docker run -dp 8080:8080 frontend```
+https://hub.docker.com/r/ijerickoz/team-6-fronend-1.0
+	
+### Backend 
+![image](https://i.imgur.com/5R5revR.png)
+
+## สรุปการ Build Jenkins
+### Frontend
+|    Date   | Build | Build success | Build fail |
+|:---------:|:-----:|:-------------:|:----------:|
+| 1/4/2022 |   7   |       2       |      5     |
+| 2/4/2022 |   7   |       2       |      5     |
+### Backend
+|    Date   | Build | Build success | Build fail |
+|:---------:|:-----:|:-------------:|:----------:|
+| 30/3/2022 |   7   |       5       |      2     |
+
+## สรุปการสร้าง Dockerfile
+### Frontend
+
+![image](https://user-images.githubusercontent.com/41195318/161385447-cf3ebb6b-158d-4d44-9680-e0e5d10e11f0.png)
+* Line#1: กำหนดสภาพแวดล้อมให้ใช้เป็น node เวอร์ชั่น 16.14
+* Line#3: สั่งให้ติดตั้ง package http-server
+* Line#5: กำหนด Working Directory ให้กับ Docker ที่ Path /app
+* Line#7: Copies file ไฟล์ที่ขึ้นต้นด้วย package และทลงท้ายด้วย .json มาที่ Docker Path /app
+* Line#9: สั่งให้ติดตั้ง package ตามไฟล์ที่คัดลอกมา
+* Line#11: Copy source code ทั้งหมดไปที่ Docker Path /app
+* Line#13: สั่ง Build Source Code
+* Line#15: กำหนด port ไว้ที่ 8080
+* Line#17: สั่งรัน website
+```docker build -t frontend .```
+```docker run -dp 8080:8080 frontend```
+https://hub.docker.com/r/ijerickoz/team-6-fronend-1.0
+	
+### Backend 
+![image](https://i.imgur.com/5R5revR.png)
+
+
+
+
 
 
 * Line#1: กำหนดสภาพแวดล้อมให้ใช้เป็น node เวอร์ชั่นล่าสุด
@@ -175,4 +308,4 @@ https://hub.docker.com/repository/docker/siwakorn62070180/team-6-backend
 8. พยายามลด layers ให้ได้มากที่สุด เพื่อให้ได้ performance ที่ดี
 9. เรียงบรรทัดของ argument ตามตัวอักษร เพื่อช่วยหลีกเลี่ยงการมี package ซ้ำและทำให้ List อัพเดตได้ง่ายขึ้น อีกทั้งยังทำให้อ่านได้ง่ายขึ้นด้วย และหลังแต่ละ argument เว้น spacebar และใส่ backslash (/) ก็ช่วยได้ด้วยเช่นกัน
 10. เมื่อจะ build image หลัง Docker ตรวจสอบ instructions ที่เราป้อนเข้าไปแล้ว จะทำการหา image ที่เก็บไว้ใน cache ที่สามารถนำมาใช้กับ image ใหม่ได้
-
+     
