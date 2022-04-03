@@ -308,4 +308,14 @@ https://hub.docker.com/repository/docker/siwakorn62070180/team-6-backend
 8. พยายามลด layers ให้ได้มากที่สุด เพื่อให้ได้ performance ที่ดี
 9. เรียงบรรทัดของ argument ตามตัวอักษร เพื่อช่วยหลีกเลี่ยงการมี package ซ้ำและทำให้ List อัพเดตได้ง่ายขึ้น อีกทั้งยังทำให้อ่านได้ง่ายขึ้นด้วย และหลังแต่ละ argument เว้น spacebar และใส่ backslash (/) ก็ช่วยได้ด้วยเช่นกัน
 10. เมื่อจะ build image หลัง Docker ตรวจสอบ instructions ที่เราป้อนเข้าไปแล้ว จะทำการหา image ที่เก็บไว้ใน cache ที่สามารถนำมาใช้กับ image ใหม่ได้
+### สรุป Line change และ จำนวน commit ของ Code
+|No.|Name|Line Change (%)|No. of Commit (%)|
+|----|----|----|----|
+|1|kns44|66%|47%|
+|2|IJerickoZ|6%| 9%|
+|3|it62070180|4%| 6%|
+|4|Supakorndev|6%| 4%|
+|5|BurnRadish|13%| 29%|
+|6|OverEarth12|5%| 5%|
+
      
