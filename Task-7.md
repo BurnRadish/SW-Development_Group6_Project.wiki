@@ -155,3 +155,11 @@ pipeline {
 * Line#9: Copy source code ทั้งหมดไปที่ Docker Path /server
 * Line#11: กำหนด port ไว้ที่ 3000
 * Line#13: รัน server ด้วยโดย node ชื่อไฟล์เป็น index.js
+```docker build -t backend .```
+```docker run -d -p 3000:3000 backend```
+
+### Dockerhub Link:
+#### Frontend
+https://hub.docker.com/r/ijerickoz/team-6-fronend-1.0
+#### Backend
+https://hub.docker.com/repository/docker/siwakorn62070180/team-6-backend
