@@ -96,3 +96,52 @@ pipeline {
                 publishHTML([
                     allowMissing: false, 
                     alwaysLinkToLastBuild: false,
+                   keepAll: false, 
+                    reportDir: './sdte-tnku/frontend/cypress/reports/mochareports/', 
+                    reportFiles: 'report.html', 
+                    reportName: 'Component Test Code Coverage report', 
+                    reportTitles: ''
+                ])
+            }
+        }
+        stage('Deploy system') {
+            steps {
+                echo 'Deploy system with vercel'
+            }
+        }
+        stage('Notification') {
+            steps {
+                echo 'Waiting for notification via vercel'
+            }
+        }
+    }
+}
+
+### Backend
+#### 1. Pull code
+- ทำการ pull code มาจากโปรเจคโดยใช้ checkout SCM
+#### 2. Download dependency
+- ทำการติดตั้ง dependency สำหรับฝั่ง backend
+#### 3. ทำ Unit test
+- ใช้คำสั่ง test => npm run test
+#### 4. สร้าง Unit test report
+- สร้าง unit report บน Jenkins pipeline ที่ได้จาก unit test
+#### 5. ทำ coverage report
+- ทำการรัน coverage test โดย => npm run test:coverage
+#### 6. สร้าง Coverage report
+- สร้าง coverage report บน Jenkins pipeline ที่ได้จาก coverage report
+#### 7. ทำการ deploy
+- deploy โดยใช้ vercel
+#### 8. Notification
+- ได้รับ e-mail แจ้งเตือนว่า deploy สำเร็จแล้วจาก vercel
+
+### แปลง Design ลงไฟล์ Jenkins ใน Backend
+
+pipeline {
+
+    agent any
+    
+    stages {
+        stage('Pull code') {
+            steps {
+                checkout scm
