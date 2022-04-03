@@ -23,7 +23,7 @@
 - ได้รับ e-mail แจ้งเตือนว่า deploy สำเร็จแล้วจาก vercel
 
 ### แปลง Design ลงไฟล์ Jenkins ในส่วน Frontend
-
+```
 pipeline {
 
     agent any
@@ -116,7 +116,7 @@ pipeline {
         }
     }
 }
-
+```
 ### Backend
 #### 1. Pull code
 - ทำการ pull code มาจากโปรเจคโดยใช้ checkout SCM
@@ -136,7 +136,7 @@ pipeline {
 - ได้รับ e-mail แจ้งเตือนว่า deploy สำเร็จแล้วจาก vercel
 
 ### แปลง Design ลงไฟล์ Jenkins ใน Backend
-
+```
 pipeline {
 
     agent any
@@ -213,6 +213,7 @@ pipeline {
         }
     }
 }
+```
 
 ## สรุปการ Build Jenkins
 ### Frontend
@@ -240,46 +241,9 @@ pipeline {
 * Line#17: สั่งรัน website
 ```docker build -t frontend .```
 ```docker run -dp 8080:8080 frontend```
-https://hub.docker.com/r/ijerickoz/team-6-fronend-1.0
 	
 ### Backend 
 ![image](https://i.imgur.com/5R5revR.png)
-
-## สรุปการ Build Jenkins
-### Frontend
-|    Date   | Build | Build success | Build fail |
-|:---------:|:-----:|:-------------:|:----------:|
-| 1/4/2022 |   7   |       2       |      5     |
-| 2/4/2022 |   7   |       2       |      5     |
-### Backend
-|    Date   | Build | Build success | Build fail |
-|:---------:|:-----:|:-------------:|:----------:|
-| 30/3/2022 |   7   |       5       |      2     |
-
-## สรุปการสร้าง Dockerfile
-### Frontend
-
-![image](https://user-images.githubusercontent.com/41195318/161385447-cf3ebb6b-158d-4d44-9680-e0e5d10e11f0.png)
-* Line#1: กำหนดสภาพแวดล้อมให้ใช้เป็น node เวอร์ชั่น 16.14
-* Line#3: สั่งให้ติดตั้ง package http-server
-* Line#5: กำหนด Working Directory ให้กับ Docker ที่ Path /app
-* Line#7: Copies file ไฟล์ที่ขึ้นต้นด้วย package และทลงท้ายด้วย .json มาที่ Docker Path /app
-* Line#9: สั่งให้ติดตั้ง package ตามไฟล์ที่คัดลอกมา
-* Line#11: Copy source code ทั้งหมดไปที่ Docker Path /app
-* Line#13: สั่ง Build Source Code
-* Line#15: กำหนด port ไว้ที่ 8080
-* Line#17: สั่งรัน website
-```docker build -t frontend .```
-```docker run -dp 8080:8080 frontend```
-https://hub.docker.com/r/ijerickoz/team-6-fronend-1.0
-	
-### Backend 
-![image](https://i.imgur.com/5R5revR.png)
-
-
-
-
-
 
 * Line#1: กำหนดสภาพแวดล้อมให้ใช้เป็น node เวอร์ชั่นล่าสุด
 * Line#3: กำหนด Working Directory ให้กับ Docker ที่ Path /sdte-tnku-backend
@@ -299,8 +263,11 @@ https://hub.docker.com/repository/docker/siwakorn62070180/team-6-backend
 
 ### สรุปเอกสารเรื่อง Best practices for writing Dockerfiles
 1. สร้าง Container ชั่วคราวไว้
-2. ต้องความเข้าใจว่า เมื่อทำการรัน docker build โฟลเดอร์ปัจจุบันจะเป็น build context โดยทันที Dockerfile จะถูกนับว่าอยู่ในโฟลเดอร์นี้
-3. สร้าง Pipe ให้กับ Dockerfile ผ่าน stdin เพื่อที่จะสามารถ Build ได้โดยไม่ต้องเขียน Dockerfile ลง Disk หรือเวลาเมื่อ Dockerfile ถูกสร้าง แล้วไม่ต้องการให้เก็บไว้
+2. ทำความเข้าใจกับ Build Context
+3. สร้าง Pipe ให้กับ Dockerfile ผ่าน stdin 
+   - สร้าง image โดยไม่มีระบุ build context เช่น ```docker build -t myimage:latest -```
+   - สร้าง image โดยระบุ build context อยู่ภายในเครื่อง เช่น ```docker build -t myimage:latest -f- .```
+   - สร้าง image โดยระบุ build context ระยะไกล เช่น ```docker build -t myimage:latest -f- https://github.com/docker-library/hello-world.git```
 4. เมื่อจะแยกไฟล์ที่ไม่ต้องการออกจากการ Build ให้ใช้ .dockerignore ในการ ignore ไฟล์ที่ไม่ต้องการไป
 5. ใช้ multi-stage builds เพราะจะทำให้ขนาดของ Image เล็กลงอย่างมาก
 6. ไม่ติดตั้ง package ที่ไม่จำเป็น
@@ -308,6 +275,23 @@ https://hub.docker.com/repository/docker/siwakorn62070180/team-6-backend
 8. พยายามลด layers ให้ได้มากที่สุด เพื่อให้ได้ performance ที่ดี
 9. เรียงบรรทัดของ argument ตามตัวอักษร เพื่อช่วยหลีกเลี่ยงการมี package ซ้ำและทำให้ List อัพเดตได้ง่ายขึ้น อีกทั้งยังทำให้อ่านได้ง่ายขึ้นด้วย และหลังแต่ละ argument เว้น spacebar และใส่ backslash (/) ก็ช่วยได้ด้วยเช่นกัน
 10. เมื่อจะ build image หลัง Docker ตรวจสอบ instructions ที่เราป้อนเข้าไปแล้ว จะทำการหา image ที่เก็บไว้ใน cache ที่สามารถนำมาใช้กับ image ใหม่ได้
+
+### สรุป Best practices ที่ทีมใช้ <br/>
+1. สร้าง Container ชั่วคราว(Create ephemeral containers) ตัว Container สามารถหยุดและทำลาย แล้วสามารถ Re-build ใหม่ได้<br/>
+2. ทำความเข้าใจใน build context (Understand build context) ในการรันคำสั่ง ```docker build -t <tag name> .``` <<< ได้ใช้ ```.``` เข้ามาเพื่อระบุว่าให้รัน docker build ที่ path เดียวกันกับ Dockerfile<br/>
+3. ไม่ติดตั้ง package ที่ไม่จำเป็น(Don’t install unnecessary packages) 
+4. แยก Container(Decouple applications) มีการแยก Container กันระหว่าง frontend และ backend
+
+### สรุป Line change และ จำนวน commit ของ WIKI
+|No.|Name|Line Change (%)|No. of Commit (%)|
+|----|----|----|----|
+|1|kns44|16%| 13%|
+|2|IJerickoZ|16%| 23%|
+|3|it62070180|16%| 20%|
+|4|Supakorndev|18%| 12%|
+|5|BurnRadish|17%| 20%|
+|6|OverEarth12|16%| 12%|
+
 ### สรุป Line change และ จำนวน commit ของ Code
 |No.|Name|Line Change (%)|No. of Commit (%)|
 |----|----|----|----|
