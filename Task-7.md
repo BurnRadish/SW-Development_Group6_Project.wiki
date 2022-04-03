@@ -169,3 +169,10 @@ https://hub.docker.com/repository/docker/siwakorn62070180/team-6-backend
 2. ต้องความเข้าใจว่า เมื่อทำการรัน docker build โฟลเดอร์ปัจจุบันจะเป็น build context โดยทันที Dockerfile จะถูกนับว่าอยู่ในโฟลเดอร์นี้
 3. สร้าง Pipe ให้กับ Dockerfile ผ่าน stdin เพื่อที่จะสามารถ Build ได้โดยไม่ต้องเขียน Dockerfile ลง Disk หรือเวลาเมื่อ Dockerfile ถูกสร้าง แล้วไม่ต้องการให้เก็บไว้
 4. เมื่อจะแยกไฟล์ที่ไม่ต้องการออกจากการ Build ให้ใช้ .dockerignore ในการ ignore ไฟล์ที่ไม่ต้องการไป
+5. ใช้ multi-stage builds เพราะจะทำให้ขนาดของ Image เล็กลงอย่างมาก
+6. ไม่ติดตั้ง package ที่ไม่จำเป็น
+7. ควรแยก Container ออกให้แต่ละ Container รับผิดชอบในแต่ละ 1 Process
+8. พยายามลด layers ให้ได้มากที่สุด เพื่อให้ได้ performance ที่ดี
+9. เรียงบรรทัดของ argument ตามตัวอักษร เพื่อช่วยหลีกเลี่ยงการมี package ซ้ำและทำให้ List อัพเดตได้ง่ายขึ้น อีกทั้งยังทำให้อ่านได้ง่ายขึ้นด้วย และหลังแต่ละ argument เว้น spacebar และใส่ backslash (/) ก็ช่วยได้ด้วยเช่นกัน
+10. เมื่อจะ build image หลัง Docker ตรวจสอบ instructions ที่เราป้อนเข้าไปแล้ว จะทำการหา image ที่เก็บไว้ใน cache ที่สามารถนำมาใช้กับ image ใหม่ได้
+
