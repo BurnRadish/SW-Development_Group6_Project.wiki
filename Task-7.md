@@ -264,7 +264,7 @@ pipeline {
 
 ### Dockerhub Link
 #### Frontend
-https://hub.docker.com/r/ijerickoz/team-6-fronend-1.0
+https://hub.docker.com/r/ijerickoz/team-6-frontend
 #### Backend
 https://hub.docker.com/repository/docker/siwakorn62070180/team-6-backend
 
