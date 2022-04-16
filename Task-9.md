@@ -113,3 +113,36 @@ Logs คือบันทึกที่ช่วยให้มองเห็
 
 
 ## ข้อมูลของ stat จาก wiki และ code
+
+|No.|Name|Line Change (%)|No. of Commit (%)|
+|----|----|----|----|
+|1|kns44|15%|15%|
+|2|IJerickoZ|21%| 28%|
+|3|it62070180|10%| 10%|
+|4|Supakorndev|16%| 6%|
+|5|BurnRadish|27%| 35%|
+|6|OverEarth12|11%| 8%|
+
+## ข้อมูลของ stat จาก wiki
+
+|No.|Name|Line Change (%)|No. of Commit (%)|
+|----|----|----|----|
+|1|kns44|x%|x%|
+|2|IJerickoZ|x%| x%|
+|3|it62070180|x%| x%|
+|4|Supakorndev|x%| x%|
+|5|BurnRadish|x%| x%|
+|6|OverEarth12|x%| x%|
+
+## สรุปการ Build Jenkins
+
+### Frontend
+|    Date   | Build | Build success | Build fail |
+|:---------:|:-----:|:-------------:|:----------:|
+| 11/4/2022 - 17/4/2022 |   20  |       9       |     11     |
+
+
+### Backend
+|    Date   | Build | Build success | Build fail |
+|:---------:|:-----:|:-------------:|:----------:|
+| 11/4/2022 - 17/4/2022 |   7   |       2       |      5     |
