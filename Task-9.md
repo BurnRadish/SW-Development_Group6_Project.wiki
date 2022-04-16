@@ -55,9 +55,38 @@
 ทางกลุ่มเราได้ทำติดตั้งส่วนเสริมเท่าที่ใช้เท่านั้น และไม่ได้ติดตั้งอะไรเกินความจำเป็น
 ```
 <img width="239" alt="image" src="https://user-images.githubusercontent.com/41195318/163679103-9ab956ea-0463-430e-bbc8-b793758032b9.png"><br/>
-* ### D5 Maintain Security Contexts<br/>
+* ### D5 Maintain Security Contexts
 คือ การแยกการทำงานของแต่ละส่วนงานให้อยู่ต่างเครื่องกัน เช่น frontend กับ backend เป็นต้น เพื่อให้สามารถจัดการความปลอดภัยแยกกัน <br/>
 ซึ่งช่วยลดความผิดพลาดได้ดีขึ้น
+```
+ทางกลุ่มเราได้ทำการแยกส่วนในการพัฒนาระหว่าง Frontend และ Backend รวมถึงการ Build Docker Image ก็มีการแยกส่วนออกจากกันด้วย
+```
+<img width="225" alt="image" src="https://user-images.githubusercontent.com/41195318/163679228-7eba799a-c804-4ce8-9b67-850d96275f85.png"><br/>
+* ### D6 Protect Secrets<br/>
+คือ การจัดการพวก secret ต่าง ๆ ให้ดีทั้ง password, token และ private key เป็นต้น
+```
+ทางกลุ่มเราได้มีการใช้ environment variables เข้ามาช่วยในการจัดการข้อมูลรหัสผ่าน และ token ต่างๆของตัวระบบ
+```
+<img width="241" alt="image" src="https://user-images.githubusercontent.com/41195318/163679319-16740436-c022-4d86-99fb-e465fea887b6.png"><br/>
+* ### D7 Resource Protection<br/>
+คือ การจัดการใช้งาน resource ของแต่ละ container ให้อยู่ในขอบเขตที่กำหนดเสมอ (limit resources) ทั้ง CPU, Memeory, Disk <br/>
+และ Network เพื่อไม่ให้ไปกระทบต่อการทำงานของ container อื่น ๆ
+* ### D8 Container Image Integrity and Origin<br/>
+คือ การจัดการ Image ที่ปลอดภัย ว่าจะไม่ถูกเปลี่ยนแปลงตั้งแต่ต้นจนถึงการ deploy
+* ### D9 Follow Immutable Paradigm<br/>
+คือ container ส่วนใหญ่ไม่ต้องการเขียนข้อมูลหรือ mount ไปยัง file system ดังนั้นกำหนดให้ container ทำงานแบบ read-only <br/>
+ช่วยทำให้มีความปลอดภัยมากขึ้น
+* ### D10 Logging<br/>
+คือ ทุก ๆ container, host และเครื่องมือในการ deploy ไม่ว่าจะเกิดเหตุการณ์ใด ๆ ก็ตามจะต้องถูกบันทึกไว้เสมอ เพื่อให้สามารถพิสูจน์การทำงานและตัวตนได้ 
+<br/>โดย log ไม่ได้เขียนไว้ใน container แนะนำให้เก็บแบบ remote หรือพวก centralize log ไป
+
 
 ## สรุปเรื่องของ 12-factor
+### 1.Codebase
+Codebase คือ Version Control ที่ถูกแยกออกมาเป็น repository เดียวเพื่อปรับใช้ใน 1 แอปพลิเคชั่น โดยจะมีการสําเนา เพื่อปรับใช้ใน Instance ของ แอปพลิเคชั่นนั้นๆ ซึ่งพวกเรากลุ่ม 6 ได้มีการนำ Github มาใช้เพื่อเป็น Version Control สำหรับกลุ่ม
+### 2.Dependencies
+Dependencies คือ ทรัพยากรที่สําคัญต่อการพัฒนาโปรเจคต่างๆ ซึ่งจะมีลักษณะแบบที่เป็น require และ recommended โดยจะช่วยให้โปรเจคนั้นสามารถพัฒนาได้ง่ายเพราะมีทรัพยากรตามที่โปรเจคนั้นต้องการ
+### 3.Config
+Config คือการ คือการปรับสภาพแวดล้อมของตัวแอปพลิเคชั่น และ Library ต่างๆที่มายุ่งเกี่ยวกัน ให้เข้ากันหมายความว่าสามารถทํางานร่วมกันได้อย่างมีประสิทธิภาพ
+
 ## ข้อมูลของ stat จาก wiki และ code
