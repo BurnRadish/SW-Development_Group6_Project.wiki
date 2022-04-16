@@ -16,7 +16,7 @@
 
 ## เทียบ Code ก่อนและหลังเพิ่ม Feature
 ### ของเดิม Wk6
-** หมายเหตุ Stat จาก week 7 เพื่อนย้ายโฟลเดอร์ผิดทำให้ Line change กระโดด จึง git revert ข้อมูลกลับมายัง wk6 และใช้ในการทำมาจนถึงปัจจุบัน ** 
+**\* หมายเหตุ Stat จาก week 7 เพื่อนย้ายโฟลเดอร์ผิดทำให้ Line change กระโดด จึง git revert ข้อมูลกลับมายัง wk6 และใช้ในการทำมาจนถึงปัจจุบัน** 
 
 |No.|Name|Line Change (%)|No. of Commit (%)|
 |----|----|----|----|
@@ -39,15 +39,15 @@
 
 ## OWASP 
 &emsp; OWASP Docker Top 10 เป็นแนวทางในการวางแผนและสร้าง container ด้วย Docker อย่างปลอดภัย การควบคุมความปลอดภัยจะมีตั้งแต่การควบคุมความปลอดภัยพื้นฐาน
-<br/>ไปจนถึงการควบคุมขั้นสูง ขึ้นอยู่กับข้อกำหนดด้านความปลอดภัยของผู้ใช้
+ไปจนถึงการควบคุมขั้นสูง ขึ้นอยู่กับข้อกำหนดด้านความปลอดภัยของผู้ใช้
 
 * ### D1 Secure User Mapping<br/>
 คือ application ใน container ไม่ควร run ด้วย root
 * ### D2 Patch Management Strategy<br/>
-ไม่ว่าจะเป็นเครื่อง host, base image และเครื่องมือในการจัดการ container อะไรมักจะมี security bug เสมอ ดังนั้นจำเป็นต้องมีการจัดการเรื่อง<br/>
+ไม่ว่าจะเป็นเครื่อง host, base image และเครื่องมือในการจัดการ container อะไรมักจะมี security bug เสมอ ดังนั้นจำเป็นต้องมีการจัดการเรื่อง
 ของการทำ patching แบบปกติและฉุกเฉินไว้ด้วย
 * ### D3 Network Separation and Firewalling<br/>
-คือ การออกแบบ network ของระบบสำคัญมาก ๆ ทั้ง network ของเครื่องมือในการจัดการ ทั้ง network ของ container ต่าง ๆ <br/>
+คือ การออกแบบ network ของระบบสำคัญมาก ๆ ทั้ง network ของเครื่องมือในการจัดการ ทั้ง network ของ container ต่าง ๆ
 ว่า container ใดจะเข้าถึงได้จากภายในเท่านั้นหรือภายนอกเท่านั้น
 * ### D4 Secure Defaults and Hardening<br/>
 คือ การทำให้แน่ใจว่ามีเพียงสิ่งที่เราต้องการใช้งานเท่านั้นที่ถูกติดตั้งและทำงานอยู่ ไม่ว่าจะเป็นที่ host, container และเครื่องมือในการจัดการ
@@ -68,16 +68,16 @@
 ```
 <img width="241" alt="image" src="https://user-images.githubusercontent.com/41195318/163679319-16740436-c022-4d86-99fb-e465fea887b6.png"><br/>
 * ### D7 Resource Protection<br/>
-คือ การจัดการใช้งาน resource ของแต่ละ container ให้อยู่ในขอบเขตที่กำหนดเสมอ (limit resources) ทั้ง CPU, Memeory, Disk <br/>
+คือ การจัดการใช้งาน resource ของแต่ละ container ให้อยู่ในขอบเขตที่กำหนดเสมอ (limit resources) ทั้ง CPU, Memeory, Disk
 และ Network เพื่อไม่ให้ไปกระทบต่อการทำงานของ container อื่น ๆ
 * ### D8 Container Image Integrity and Origin<br/>
 คือ การจัดการ Image ที่ปลอดภัย ว่าจะไม่ถูกเปลี่ยนแปลงตั้งแต่ต้นจนถึงการ deploy
 * ### D9 Follow Immutable Paradigm<br/>
-คือ container ส่วนใหญ่ไม่ต้องการเขียนข้อมูลหรือ mount ไปยัง file system ดังนั้นกำหนดให้ container ทำงานแบบ read-only <br/>
+คือ container ส่วนใหญ่ไม่ต้องการเขียนข้อมูลหรือ mount ไปยัง file system ดังนั้นกำหนดให้ container ทำงานแบบ read-only 
 ช่วยทำให้มีความปลอดภัยมากขึ้น
 * ### D10 Logging<br/>
 คือ ทุก ๆ container, host และเครื่องมือในการ deploy ไม่ว่าจะเกิดเหตุการณ์ใด ๆ ก็ตามจะต้องถูกบันทึกไว้เสมอ เพื่อให้สามารถพิสูจน์การทำงานและตัวตนได้ 
-<br/>โดย log ไม่ได้เขียนไว้ใน container แนะนำให้เก็บแบบ remote หรือพวก centralize log ไป
+โดย log ไม่ได้เขียนไว้ใน container แนะนำให้เก็บแบบ remote หรือพวก centralize log ไป
 
 
 ## สรุปเรื่องของ 12-factor
@@ -112,7 +112,7 @@ Logs คือบันทึกที่ช่วยให้มองเห็
 ควรมีคำสั่งสำหรับ Admin/ Management ที่ใช้สำหรับการ develop หรือการ maintenance โดยเฉพาะและต้องไม่ยุ่งเกี่ยวกับกับ Process หลักของ App และ Process นี้จะต้องถูกทำลายหลังใช้งานเสร็จสิ้นเป็นการรัน process แบบครั้งเดียว
 
 
-## ข้อมูลของ stat จาก wiki และ code
+## ข้อมูลของ stat จาก code
 
 |No.|Name|Line Change (%)|No. of Commit (%)|
 |----|----|----|----|
@@ -127,12 +127,12 @@ Logs คือบันทึกที่ช่วยให้มองเห็
 
 |No.|Name|Line Change (%)|No. of Commit (%)|
 |----|----|----|----|
-|1|kns44|x%|x%|
-|2|IJerickoZ|x%| x%|
-|3|it62070180|x%| x%|
-|4|Supakorndev|x%| x%|
-|5|BurnRadish|x%| x%|
-|6|OverEarth12|x%| x%|
+|1|kns44|15%|12%|
+|2|IJerickoZ|22%| 28%|
+|3|it62070180|14%| 17%|
+|4|Supakorndev|17%| 11%|
+|5|BurnRadish|17%| 20%|
+|6|OverEarth12|15%| 11%|
 
 ## สรุปการ Build Jenkins
 
