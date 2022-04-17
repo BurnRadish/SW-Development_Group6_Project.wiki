@@ -17,6 +17,8 @@
 
 ### ระบบหลังเพิ่ม Feature
 	หลังจากที่เพิ่ม feature ทำให้ระบบสามารถเพิ่ม comment ให้สถานที่นั้นๆได้ โดยจะเก็บข้อมูล comment เข้าสู่ฐานข้อมูล ฐานข้อมูลที่ใช้ก็คือ mongoDB 
+![image](https://user-images.githubusercontent.com/41195318/163719442-a809d3f5-e76e-4585-b9d6-980ecd3770b4.png)
+
 
 ### เทียบ Code ก่อนและหลังเพิ่ม Feature
 ของเดิม Wk6<br/>
