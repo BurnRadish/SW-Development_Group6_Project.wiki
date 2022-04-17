@@ -11,7 +11,6 @@
 * Backend - http://159.223.45.216:2077/
 ## New feature
 * [Flow&Structure การเพิ่มรีวิวของสถานที่](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Flow-2)
-* Test ที่เพิ่มจาก Feature ใหม่ : Component Test
 
 ### ระบบก่อนเพิ่ม Feature
 	ในส่วนของระบบเดิมนั้นจะมีแค่แสดงรายละเอียดของสถานที่ที่ค้นหาเท่านั้น
