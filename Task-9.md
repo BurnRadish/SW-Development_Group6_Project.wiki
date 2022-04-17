@@ -115,9 +115,16 @@ Logs คือบันทึกที่ช่วยให้มองเห็
 ### 1.Codebase
 นำแนวคิดมาประยุกต์กับ Git โดยใช้เป็นต้นแบบทำ version control
 ### 2.Dependencies
-มีการประกาศ package ต่างๆ ไว้ใน package.json โดยแบ่งเป็น 2 ส่วนหลักๆก็คือ ส่วน dependencies ปกติกับ dependencies สำหรับ dev เพื่อให้สะดวกต่อการนำไปพัฒนาต่อยอดกับทดสอบระบบ
-### 3.Port binding
-ในทางฝั่ง backend มีการกำหนดการทำงานของ port ด้วย express โดยให้ทำงานตาม port ที่กำหนดหรือ environment port
+มีการประกาศ package ต่างๆ ไว้ใน package.json โดยแบ่งเป็น 2 ส่วนหลักๆก็คือ ส่วน dependencies ปกติกับ dependencies สำหรับ dev เพื่อให้สะดวกต่อการนำไปพัฒนาต่อยอดกับทดสอบระบบ<br/>
+<img width="233" alt="image" src="https://user-images.githubusercontent.com/41195318/163718743-3bad4f5d-e9ee-4767-b6c3-19d37e305b00.png">
+### 4.Backing services
+มีการใช้งานระบบภายนอกอย่างเช่น MongoDB Cloud<br/>
+<img width="206" alt="image" src="https://user-images.githubusercontent.com/41195318/163718776-5baa7269-54cc-4b1b-9c03-60a9832234fc.png">
+### 5.Build, release, run
+มีการสร้าง Dockerfile และ Docker compose เพื่อใช้ในการ Build, release, run
+### 7.Port binding
+ในทางฝั่ง backend มีการกำหนดการทำงานของ port ด้วย express โดยให้ทำงานตาม port ที่กำหนดหรือ environment port<br/>
+<img width="181" alt="image" src="https://user-images.githubusercontent.com/41195318/163718702-3f6b504a-1b9e-418a-8dde-55886438e71d.png">
 
 
 ## ข้อมูลของ stat จาก code
