@@ -111,6 +111,14 @@ Logs คือบันทึกที่ช่วยให้มองเห็
 ### 12.Admin processes
 ควรมีคำสั่งสำหรับ Admin/ Management ที่ใช้สำหรับการ develop หรือการ maintenance โดยเฉพาะและต้องไม่ยุ่งเกี่ยวกับกับ Process หลักของ App และ Process นี้จะต้องถูกทำลายหลังใช้งานเสร็จสิ้นเป็นการรัน process แบบครั้งเดียว
 
+## การนำ 12-factor with docker ไปประยุกต์ใช้
+### 1.Codebase
+นำแนวคิดมาประยุกต์กับ Git โดยใช้เป็นต้นแบบทำ version control
+### 2.Dependencies
+มีการประกาศ package ต่างๆ ไว้ใน package.json โดยแบ่งเป็น 2 ส่วนหลักๆก็คือ ส่วน dependencies ปกติกับ dependencies สำหรับ dev เพื่อให้สะดวกต่อการนำไปพัฒนาต่อยอดกับทดสอบระบบ
+### 3.Port binding
+ในทางฝั่ง backend มีการกำหนดการทำงานของ port ด้วย express โดยให้ทำงานตาม port ที่กำหนดหรือ environment port
+
 
 ## ข้อมูลของ stat จาก code
 
