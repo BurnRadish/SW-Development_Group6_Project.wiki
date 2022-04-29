@@ -1,5 +1,5 @@
 ## [Home](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki)
-* [Task 1 Project Management Tools](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/W1---Project-Management-tools)
+* [Task 1 Project Management Tools](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-1)
 * [Task 2 Flow](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Task-2)
   * [Flow 1](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Flow-1)
   * [Flow 2](https://github.com/BurnRadish/SW-Development_Group6_Project/wiki/Flow-2)
